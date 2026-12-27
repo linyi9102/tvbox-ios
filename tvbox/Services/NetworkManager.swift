@@ -60,6 +60,17 @@ class NetworkManager {
         headers: [String: String]? = nil,
         maxRetries: Int = NetworkManager.defaultMaxRetries
     ) async throws -> String {
+        // 内置离线公开测试源：https://builtin.tvbox.local/<name>.json 直接从 App Bundle 读取
+        if let range = urlString.range(of: "https://builtin.tvbox.local/") {
+            let name = String(urlString[range.upperBound...])
+                .replacingOccurrences(of: ".json", with: "")
+            guard let resourceURL =
+                    Bundle.main.url(forResource: name, withExtension: "json", subdirectory: "config")
+                    ?? Bundle.main.url(forResource: name, withExtension: "json") else {
+                throw NetworkError.invalidURL(urlString)
+            }
+            return try String(contentsOf: resourceURL, encoding: .utf8)
+        }
         guard let url = URL(string: urlString.trimmingCharacters(in: .whitespacesAndNewlines)) else {
             throw NetworkError.invalidURL(urlString)
         }

@@ -1,0 +1,29 @@
+{
+  "code": 1,
+  "msg": "ok",
+  "page": 1,
+  "pagecount": 1,
+  "limit": 20,
+  "total": 1,
+  "class": [
+    {
+      "type_id": 1,
+      "type_name": "公开测试"
+    }
+  ],
+  "list": [
+    {
+      "vod_id": 5001,
+      "vod_name": "Apple Dolby Vision + Atmos",
+      "vod_pic": "",
+      "vod_remarks": "DV HLS",
+      "vod_year": "2026",
+      "vod_area": "Public Test",
+      "type_name": "公开测试",
+      "vod_content": "Apple official advanced HDR/audio HLS test",
+      "type_id": 1,
+      "vod_play_from": "DV HLS",
+      "vod_play_url": "-play$$https://devstreaming-cdn.apple.com/videos/streaming/examples/adv_dv_atmos/main.m3u8"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "code": 1,
+  "msg": "ok",
+  "page": 1,
+  "pagecount": 1,
+  "limit": 20,
+  "total": 4,
+  "class": [
+    {
+      "type_id": 1,
+      "type_name": "公开测试"
+    }
+  ],
+  "list": [
+    {
+      "vod_id": 7001,
+      "vod_name": "Sintel (W3C Trailer)",
+      "vod_pic": "",
+      "vod_remarks": "MP4",
+      "vod_year": "2026",
+      "vod_area": "Public Test",
+      "type_name": "公开测试",
+      "vod_content": "Blender open movie, CC-BY",
+      "type_id": 1,
+      "vod_play_from": "MP4",
+      "vod_play_url": "-play$$https://media.w3.org/2010/05/sintel/trailer.mp4"
+    },
+    {
+      "vod_id": 7002,
+      "vod_name": "Big Buck Bunny (W3C)",
+      "vod_pic": "",
+      "vod_remarks": "MP4",
+      "vod_year": "2026",
+      "vod_area": "Public Test",
+      "type_name": "公开测试",
+      "vod_content": "Blender open movie, CC-BY",
+      "type_id": 1,
+      "vod_play_from": "MP4",
+      "vod_play_url": "-play$$https://media.w3.org/2010/05/bunny/movie.mp4"
+    },
+    {
+      "vod_id": 7003,
+      "vod_name": "Big Buck Bunny (W3Schools)",
+      "vod_pic": "",
+      "vod_remarks": "MP4",
+      "vod_year": "2026",
+      "vod_area": "Public Test",
+      "type_name": "公开测试",
+      "vod_content": "Blender open movie, CC-BY",
+      "type_id": 1,
+      "vod_play_from": "MP4",
+      "vod_play_url": "-play$$https://www.w3schools.com/html/mov_bbb.mp4"
+    },
+    {
+      "vod_id": 7004,
+      "vod_name": "Sintel 480p (Blender)",
+      "vod_pic": "",
+      "vod_remarks": "MP4",
+      "vod_year": "2026",
+      "vod_area": "Public Test",
+      "type_name": "公开测试",
+      "vod_content": "Blender Foundation official trailer",
+      "type_id": 1,
+      "vod_play_from": "MP4",
+      "vod_play_url": "-play$$https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
+    }
+  ]
+}

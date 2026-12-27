@@ -28,6 +28,8 @@ targets:
       - path: tvbox
         excludes:
           - Info.plist
+      - path: config
+        type: folder
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: xyz.appinstall.nov.carbon.lam

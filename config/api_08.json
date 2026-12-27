@@ -1,0 +1,42 @@
+{
+  "code": 1,
+  "msg": "ok",
+  "page": 1,
+  "pagecount": 1,
+  "limit": 20,
+  "total": 2,
+  "class": [
+    {
+      "type_id": 1,
+      "type_name": "公开测试"
+    }
+  ],
+  "list": [
+    {
+      "vod_id": 8001,
+      "vod_name": "Flower (MDN CC0)",
+      "vod_pic": "",
+      "vod_remarks": "MP4",
+      "vod_year": "2026",
+      "vod_area": "Public Test",
+      "type_name": "公开测试",
+      "vod_content": "MDN CC0 sample video",
+      "type_id": 1,
+      "vod_play_from": "MP4",
+      "vod_play_url": "-play$$https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+    },
+    {
+      "vod_id": 8002,
+      "vod_name": "Angel One (Shaka HLS)",
+      "vod_pic": "",
+      "vod_remarks": "HLS",
+      "vod_year": "2026",
+      "vod_area": "Public Test",
+      "type_name": "公开测试",
+      "vod_content": "Shaka Player public demo HLS",
+      "type_id": 1,
+      "vod_play_from": "HLS",
+      "vod_play_url": "-play$$https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8"
+    }
+  ]
+}

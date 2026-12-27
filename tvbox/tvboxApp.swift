@@ -73,6 +73,10 @@ class AppState: ObservableObject {
     private var networkRestoredCancellable: AnyCancellable?
     
     init() {
+        // 首次启动自动加载内置公开测试源；用户可在设置页替换为自己的合法源地址
+        UserDefaults.standard.register(defaults: [
+            HawkConfig.API_URL: "https://builtin.tvbox.local/tvbox_config.json"
+        ])
         setupNetworkRestoredAutoRetry()
     }
     
