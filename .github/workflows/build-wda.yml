@@ -1,0 +1,77 @@
+name: Build unsigned WDA (TrollStore)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [wda]
+
+jobs:
+  build:
+    name: Build WebDriverAgent.ipa
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - name: Checkout WebDriverAgent 11.4.1
+        uses: actions/checkout@v4
+        with:
+          repository: zebrunner/WebDriverAgent
+          ref: 11.4.1
+          path: wda
+
+      - name: Show Xcode environment
+        run: |
+          xcode-select -p
+          xcodebuild -version
+          xcodebuild -showsdks | grep -i iphoneos || true
+
+      - name: Build WDA for real device (unsigned)
+        working-directory: wda
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing \
+            -project WebDriverAgent.xcodeproj \
+            -scheme WebDriverAgentRunner \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath build \
+            -skipPackagePluginValidation \
+            -skipMacroValidation \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_ENTITLEMENTS="" \
+            DEVELOPMENT_TEAM="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            ARCHS=arm64 \
+            ONLY_ACTIVE_ARCH=NO 2>&1 | tee build.log | tail -60
+
+      - name: Package unsigned IPA
+        working-directory: wda
+        run: |
+          set -euo pipefail
+          APP=$(find build/Build/Products -maxdepth 2 -name "WebDriverAgentRunner-Runner.app" -print -quit)
+          if [ -z "$APP" ]; then
+            echo "::error::WebDriverAgentRunner-Runner.app not found"
+            tail -80 build.log || true
+            exit 1
+          fi
+          echo "APP=$APP"
+          rm -rf out
+          mkdir -p out/Payload
+          cp -R "$APP" out/Payload/
+          rm -rf out/Payload/WebDriverAgentRunner-Runner.app/_CodeSignature
+          /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" out/Payload/WebDriverAgentRunner-Runner.app/Info.plist
+          /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" out/Payload/WebDriverAgentRunner-Runner.app/Info.plist
+          /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" out/Payload/WebDriverAgentRunner-Runner.app/Info.plist
+          ls -la out/Payload/WebDriverAgentRunner-Runner.app
+          ls -la out/Payload/WebDriverAgentRunner-Runner.app/Frameworks | head -30 || true
+          cd out
+          zip -qry ../WDA-unsigned.ipa Payload
+          ls -lh ../WDA-unsigned.ipa
+
+      - name: Upload WDA IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: WDA-unsigned-ipa
+          path: wda/WDA-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30
