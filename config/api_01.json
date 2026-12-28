@@ -23,7 +23,7 @@
       "vod_content": "Apple official adaptive HLS test stream",
       "type_id": 1,
       "vod_play_from": "fMP4 HLS",
-      "vod_play_url": "-play$$https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+      "vod_play_url": "正片$https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
     }
   ]
 }

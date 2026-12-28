@@ -23,7 +23,7 @@
       "vod_content": "MDN CC0 sample video",
       "type_id": 1,
       "vod_play_from": "MP4",
-      "vod_play_url": "-play$$https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+      "vod_play_url": "正片$https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
     },
     {
       "vod_id": 8002,
@@ -36,7 +36,7 @@
       "vod_content": "Shaka Player public demo HLS",
       "type_id": 1,
       "vod_play_from": "HLS",
-      "vod_play_url": "-play$$https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8"
+      "vod_play_url": "正片$https://storage.googleapis.com/shaka-demo-assets/angel-one-hls/hls.m3u8"
     }
   ]
 }

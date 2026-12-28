@@ -23,7 +23,7 @@
       "vod_content": "Apple official MPEG-TS HLS test stream",
       "type_id": 1,
       "vod_play_from": "TS HLS",
-      "vod_play_url": "-play$$https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+      "vod_play_url": "正片$https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
     }
   ]
 }

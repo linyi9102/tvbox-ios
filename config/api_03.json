@@ -23,7 +23,7 @@
       "vod_content": "Apple official 4:3 multi-bitrate HLS",
       "type_id": 1,
       "vod_play_from": "HLS",
-      "vod_play_url": "-play$$https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8"
+      "vod_play_url": "正片$https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8"
     }
   ]
 }

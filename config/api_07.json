@@ -23,7 +23,7 @@
       "vod_content": "Blender open movie, CC-BY",
       "type_id": 1,
       "vod_play_from": "MP4",
-      "vod_play_url": "-play$$https://media.w3.org/2010/05/sintel/trailer.mp4"
+      "vod_play_url": "正片$https://media.w3.org/2010/05/sintel/trailer.mp4"
     },
     {
       "vod_id": 7002,
@@ -36,7 +36,7 @@
       "vod_content": "Blender open movie, CC-BY",
       "type_id": 1,
       "vod_play_from": "MP4",
-      "vod_play_url": "-play$$https://media.w3.org/2010/05/bunny/movie.mp4"
+      "vod_play_url": "正片$https://media.w3.org/2010/05/bunny/movie.mp4"
     },
     {
       "vod_id": 7003,
@@ -49,7 +49,7 @@
       "vod_content": "Blender open movie, CC-BY",
       "type_id": 1,
       "vod_play_from": "MP4",
-      "vod_play_url": "-play$$https://www.w3schools.com/html/mov_bbb.mp4"
+      "vod_play_url": "正片$https://www.w3schools.com/html/mov_bbb.mp4"
     },
     {
       "vod_id": 7004,
@@ -62,7 +62,7 @@
       "vod_content": "Blender Foundation official trailer",
       "type_id": 1,
       "vod_play_from": "MP4",
-      "vod_play_url": "-play$$https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
+      "vod_play_url": "正片$https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
     }
   ]
 }
