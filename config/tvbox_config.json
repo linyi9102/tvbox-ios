@@ -47,7 +47,7 @@
     },
     {
       "key": "akamai_live",
-      "name": "Akamai Live Test",
+      "name": "Mux Test HLS",
       "type": 1,
       "api": "https://builtin.tvbox.local/api_06.json",
       "searchable": 1,
