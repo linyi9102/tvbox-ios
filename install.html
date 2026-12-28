@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPad 一键安装</title>
+<style>
+  body{margin:0;padding:28px 18px;font-family:-apple-system,"PingFang SC",sans-serif;background:#0f1115;color:#e8eaed;}
+  h1{font-size:22px;margin:0 0 6px;}
+  p.sub{margin:0 0 22px;color:#9aa0a6;font-size:14px;line-height:1.55;}
+  a.btn{display:block;box-sizing:border-box;width:100%;padding:20px 18px;margin:0 0 14px;border-radius:16px;
+    background:#1a73e8;color:#fff;text-decoration:none;text-align:center;font-size:19px;font-weight:600;letter-spacing:.5px;}
+  a.btn.wda{background:#188038;}
+  a.btn:active{opacity:.8;}
+  .tip{background:#1c2026;border-radius:12px;padding:12px 14px;color:#9aa0a6;font-size:13px;line-height:1.6;margin-top:8px;}
+  .tip b{color:#e8eaed;font-weight:600;}
+  code{font-size:12px;word-break:break-all;}
+</style>
+</head>
+<body>
+  <h1>TrollStore 一键安装</h1>
+  <p class="sub">先点一个按钮 → 系统弹 “Open in TrollStore?” 点 <b>Open</b> → 等下载完再弹出安装确认，点 <b>Install</b>。两个都点完即可，不用重复操作。</p>
+  <a class="btn" href="apple-magnifier://install?url=https%3A%2F%2Fgithub.com%2Flinyi9102%2Ftvbox-ios%2Freleases%2Fdownload%2Fipad-install%2FTVBox-unsigned.ipa">
+    ① 安装 TVBox（内置源版）
+  </a>
+  <a class="btn wda" href="apple-magnifier://install?url=https%3A%2F%2Fgithub.com%2Flinyi9102%2Ftvbox-ios%2Freleases%2Fdownload%2Fipad-install%2FWDA-unsigned.ipa">
+    ② 安装 WebDriverAgent（WDA）
+  </a>
+  <div class="tip">
+    <b>原理</b>：按钮调用 TrollStore 的 <code>apple-magnifier://install</code> 协议，由 TrollStore 下载并签名安装。下载走的是 GitHub Release 直链。<br>
+    若第一个装完提示 “Reboot Required”，点 <b>Close</b> 继续装第二个即可，重启可选。<br>
+    装完后可回到 <b>电脑端</b> 继续执行 WDA 无人值守部署。
+  </div>
+</body>
+</html>
