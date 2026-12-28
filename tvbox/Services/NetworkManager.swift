@@ -62,8 +62,13 @@ class NetworkManager {
     ) async throws -> String {
         // 内置离线公开测试源：https://builtin.tvbox.local/<name>.json 直接从 App Bundle 读取
         if let range = urlString.range(of: "https://builtin.tvbox.local/") {
-            let name = String(urlString[range.upperBound...])
-                .replacingOccurrences(of: ".json", with: "")
+            var name = String(urlString[range.upperBound...])
+            // 内置源静态 JSON 不区分查询参数（?ac=class / ?ac=videolist / ?pg=1 等），
+            // 先截掉 query/fragment，再到 App Bundle 里查找对应文件。
+            if let cut = name.firstIndex(where: { $0 == "?" || $0 == "#" }) {
+                name = String(name[..<cut])
+            }
+            name = name.replacingOccurrences(of: ".json", with: "")
             guard let resourceURL =
                     Bundle.main.url(forResource: name, withExtension: "json", subdirectory: "config")
                     ?? Bundle.main.url(forResource: name, withExtension: "json") else {
