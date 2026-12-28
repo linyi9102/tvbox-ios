@@ -1,0 +1,29 @@
+{
+  "code": 1,
+  "msg": "ok",
+  "page": 1,
+  "pagecount": 1,
+  "limit": 20,
+  "total": 1,
+  "class": [
+    {
+      "type_id": 1,
+      "type_name": "NAS本地测试"
+    }
+  ],
+  "list": [
+    {
+      "vod_id": 9002,
+      "vod_name": "NAS 影视视频播放测试",
+      "vod_pic": "",
+      "vod_remarks": "NAS LAN",
+      "vod_year": "2026",
+      "vod_area": "LAN",
+      "type_name": "NAS本地测试",
+      "vod_content": "NAS video stream test",
+      "type_id": 1,
+      "vod_play_from": "NAS MP4",
+      "vod_play_url": "-play$$http://192.168.31.249:5666/s/download/6fb843ca853a465a9b?token=36c603aaa17d74b746e05acccdc3eb43"
+    }
+  ]
+}
