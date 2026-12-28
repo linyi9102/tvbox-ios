@@ -1,0 +1,15 @@
+{
+  "sites": [
+    {
+      "key": "fmt_test",
+      "name": "格式验证源",
+      "type": 1,
+      "api": "https://cdn.jsdelivr.net/gh/linyi9102/tvbox-ios@441df8e/fmt_test_api.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    }
+  ],
+  "lives": [],
+  "parses": []
+}
