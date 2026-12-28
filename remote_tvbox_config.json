@@ -1,0 +1,78 @@
+{
+  "sites": [
+    {
+      "key": "apple_fmp4",
+      "name": "Apple Bipbop fMP4",
+      "type": 1,
+      "api": "https://raw.githack.com/linyi9102/tvbox-ios/c9bc968/config/api_01.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "apple_16x9",
+      "name": "Apple Bipbop 16x9",
+      "type": 1,
+      "api": "https://raw.githack.com/linyi9102/tvbox-ios/c9bc968/config/api_02.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "apple_4x3",
+      "name": "Apple Bipbop 4x3",
+      "type": 1,
+      "api": "https://raw.githack.com/linyi9102/tvbox-ios/c9bc968/config/api_03.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "apple_ts",
+      "name": "Apple Bipbop TS",
+      "type": 1,
+      "api": "https://raw.githack.com/linyi9102/tvbox-ios/c9bc968/config/api_04.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "apple_dv",
+      "name": "Apple DV / Atmos",
+      "type": 1,
+      "api": "https://raw.githack.com/linyi9102/tvbox-ios/c9bc968/config/api_05.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "akamai_live",
+      "name": "Mux Test HLS",
+      "type": 1,
+      "api": "https://raw.githack.com/linyi9102/tvbox-ios/c9bc968/config/api_06.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "w3c_open",
+      "name": "W3C / Blender Open",
+      "type": 1,
+      "api": "https://raw.githack.com/linyi9102/tvbox-ios/c9bc968/config/api_07.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "cc0_media",
+      "name": "CC0 / Shaka Demo",
+      "type": 1,
+      "api": "https://raw.githack.com/linyi9102/tvbox-ios/c9bc968/config/api_08.json",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    }
+  ],
+  "lives": [],
+  "parses": []
+}
