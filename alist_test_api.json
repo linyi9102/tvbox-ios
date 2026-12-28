@@ -1,0 +1,29 @@
+{
+  "code": 1,
+  "msg": "ok",
+  "page": 1,
+  "pagecount": 1,
+  "limit": 20,
+  "total": 1,
+  "class": [
+    {
+      "type_id": 1,
+      "type_name": "AList本地测试"
+    }
+  ],
+  "list": [
+    {
+      "vod_id": 9501,
+      "vod_name": "AList NAS 影视测试片",
+      "vod_pic": "",
+      "vod_remarks": "NAS LAN",
+      "vod_year": "2026",
+      "vod_area": "LAN",
+      "type_name": "AList本地测试",
+      "vod_content": "AList direct NAS video test",
+      "type_id": 1,
+      "vod_play_from": "MP4",
+      "vod_play_url": "-play$$http://192.168.31.249:5244/p/%E5%BD%B1%E8%A7%86/1993%20%E7%AB%99%E7%9B%B4%E5%95%B0%EF%BC%8C%E5%88%AB%E8%B6%B4%E4%B8%8B%201080P%20%E4%B8%AD%E5%AD%97%E5%B9%95.mp4?sign=BC1crQgVdFc6myKmxNyN9rlZjr2JJ-vf0NlDHP1iWO4=:0"
+    }
+  ]
+}
