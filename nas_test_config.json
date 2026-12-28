@@ -4,7 +4,7 @@
       "key": "nas_test",
       "name": "NAS 影视测试",
       "type": 1,
-      "api": "https://raw.githack.com/linyi9102/tvbox-ios/0a9bbcd/nas_test_api.json",
+      "api": "https://cdn.jsdelivr.net/gh/linyi9102/tvbox-ios@597caab/nas_test_api.json",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
