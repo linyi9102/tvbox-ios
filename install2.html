@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marco / Panda 体验安装</title>
+<style>
+  body{margin:0;padding:28px 18px;font-family:-apple-system,"PingFang SC",sans-serif;background:#0f1115;color:#e8eaed;}
+  h1{font-size:22px;margin:0 0 6px;}
+  p.sub{margin:0 0 22px;color:#9aa0a6;font-size:14px;line-height:1.55;}
+  a.btn{display:block;box-sizing:border-box;width:100%;padding:20px 18px;margin:0 0 14px;border-radius:16px;
+    background:#1a73e8;color:#fff;text-decoration:none;text-align:center;font-size:19px;font-weight:600;letter-spacing:.5px;}
+  a.btn.panda{background:#8e44ad;}
+  a.btn:active{opacity:.8;}
+  .tip{background:#1c2026;border-radius:12px;padding:12px 14px;color:#9aa0a6;font-size:13px;line-height:1.6;margin-top:8px;}
+  .tip b{color:#e8eaed;font-weight:600;}
+</style>
+</head>
+<body>
+  <h1>TrollStore 安装：Marco Movie / Panda</h1>
+  <p class="sub">点按钮 → 系统弹 “Open in TrollStore?” 点 <b>Open</b> → 等下载完弹出安装确认，点 <b>Install</b>。两个都装来对比。</p>
+  <a class="btn" href="apple-magnifier://install?url=https%3A%2F%2Fgithub.com%2Flinyi9102%2Ftvbox-ios%2Freleases%2Fdownload%2Fipad-install%2FMarcoMovie-0.9.4-unsigned.ipa">
+    ① 安装 Marco Movie 0.9.4（约 68MB）
+  </a>
+  <a class="btn panda" href="apple-magnifier://install?url=https%3A%2F%2Fgithub.com%2Flinyi9102%2Ftvbox-ios%2Freleases%2Fdownload%2Fipad-install%2FPanda-iOS-1.2.19-unsigned.ipa">
+    ② 安装 Panda 1.2.19（约 3.9MB）
+  </a>
+  <div class="tip">
+    <b>说明</b>：Marco Movie 是原生播放器（libmpv/AVPlayer + 内嵌 Spider，支持 TVBox JSON 订阅）；Panda 是 WKWebView 外壳 + 本地代理（支持 TVBox 路线/订阅）。<br>
+    两个都是空壳，装完需自行导入源；建议先用 TVBox 现有的源测试。<br>
+    若提示 “Reboot Required”，点 <b>Close</b> 继续装另一个。
+  </div>
+</body>
+</html>
